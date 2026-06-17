@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+#driverForm {
+    width: 700px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#driverForm input {
+    width: 200px;
+    height: 30px;
+    border: 1px solid #ccc;
+}
+#driverForm button {
+    width: 70px;
+    height: 30px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 300ms;
+}
+#driverForm button:hover {
+    background-color: #0056b3;
+}
+
+.addtable {
+    width: 1100px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+#driver-table {
+    width: 1200px;
+    height: auto;
+    border: 1px solid #000000;
+    margin-top: 20px;
+}
+
+#changebtn {
+    width: 70px;
+    height: 30px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 300ms;
+}
+#changebtn:hover {
+    background-color: #218838;
+}
+
+#deletebtn {
+    width: 70px;
+    height: 30px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 300ms;
+}
+#deletebtn:hover {
+    background-color: #c82333;
+}

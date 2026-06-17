@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="addtable">
+        <h1>Таблица водителей</h1>
+        <form id="driverForm">
+            <input type="text" id="name" placeholder="ФИО" required>
+            <input type="text" id="vehicleNumber" placeholder="Номер машины" required>
+            <input type="text" id="duty" placeholder="Долг" required>
+            <button id="addDriverButton" type="submit">Add Driver</button>
+        </form>
+        
+    </div>
+    <table id="driverTable">
+        <caption>Таблица водителей</caption>
+        <thead>
+            <tr>
+                <th>ФИО</th>
+                <th>Номер машины</th>
+                <th>Долг</th>
+            </tr>
+        </thead>
+        <tbody id="driverTableBody">
+            <!-- Driver rows will be added here -->
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="2">Общий долг:</td>
+                <td id="totalDebt">0</td>
+            </tr>
+        </tfoot>
+    </table>
+    
+    <script src="script.js"></script>
+</body>
+</html>
